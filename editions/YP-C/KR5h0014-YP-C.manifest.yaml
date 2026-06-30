@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5h0014/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5h0014/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 碧霞元君護國庇民普濟保生妙經
+  date: '2015-08-29 03:02:42.675845'
+  source:
+    repository: kanripo
+    path: KR5h0014
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5h0014_000-YP-C.yaml, hash: 'sha256:4adba12d4434916e725dde948d348ca1b5e2d8a0462773501c84c13467ab6e29'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5h0014_000-YP-C.markers.yaml, hash: 'sha256:379033d3c5fd4211d5077192b973ded3c3511a2b8d04011c760a2bcb343b38a9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5h0014_YP-C_03diji-05-0101a
+    span:
+    - body
+    - 0
+    - 2038
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f4a89ec94af174cb9e925cdf8825cb0ff6c7fbb023f50031d1e54f1cc84e4e5b
